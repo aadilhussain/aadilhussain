@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/aadil-mevafarosh-aa1b8336">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:aadilhussain1988@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail" />
   </a>
   <img src="https://img.shields.io/badge/Based%20in-Udaipur%2C%20India-informational?style=flat" />
